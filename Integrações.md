@@ -5,7 +5,7 @@ Integrações de Notificações, quando habilitadas e selecionadas realizam o en
 - [x] Telegram
 - [x] E-mail
 
-### Para Uploads de Arquivos de Backup
+### Para Uploads
 Integrações de Upload, quando habilitadas e selecionadas realizam o Upload dos Arquivos de Backup. São elas:
 
 - [x] FTP
