@@ -1,6 +1,6 @@
 # Bem-Vindo(a) a AutoFBackup wiki!
 
-### [Instalação/Pré-requisitos](https://pages.github.com/)
+### [[Instalação/Pré-requisitos|Instalacao/Prerequisitos]]
 Tudo que você precisa saber para começar a usar o AutoFBackup.
 
 ### [Configurações](https://pages.github.com/)
