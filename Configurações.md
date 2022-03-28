@@ -18,3 +18,5 @@
 | Executar Aplicativo Depois do Backup: | Aplicativo executado depois da criação do Arquivo de Backup | Sim | **O AutoFBackup não irá aguardar a conclusão do Aplicativo, apenas irá executá-lo.** / **O Aplicativo só será executado caso haja êxito na criação do Arquivo de Backup.**|
 | Argumentos²: | Argumentos para a Configuração "Executar Aplicativo Depois do Backup". | Sim |
 | Excluir Arquivos de Backup mais antigos que | O AutoFBackup excluirá arquivos cuja extensão seja: zip ou fbk do Diretório de Backups informado, respeitando a regra de dias inserida. | Sim | **Este processo só será executado caso haja êxito na criação do Arquivo de Backup.** / **Cuidado ao salvar arquivos pessoais no Diretório de Backups se essa opção estiver ativa.** |
+
+### **Configurações com "Mutável" igual a "Sim" podem ser sobrescritas para cada Arquivo de Rotina**. Veja mais sobre Como Criar Arquivos de Rotina em ...
