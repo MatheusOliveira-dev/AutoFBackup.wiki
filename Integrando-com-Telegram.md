@@ -15,8 +15,7 @@
 
 ![image](https://user-images.githubusercontent.com/54098626/160504894-f507ff38-d8de-4249-b987-129662ae5034.png)
 
-2. Preencha o campo:
-* AccessToken Bot: Informe o AccessToken obtido na criação do Bot (passo 1)
+2. Preencha o campo "**AccessToken Bot**": Informe o AccessToken obtido na criação do Bot (passo 1)
 
 3. Clique no botão de ajuda para obter o Chat ID de Destino. Se tudo feito corretamente até aqui, o AutoFBackup obterá a última mensagem enviada ao seu Bot (ou seja, o processo realizado no passo 3). Através disso, é possível saber o ChatID de Destino.
 
