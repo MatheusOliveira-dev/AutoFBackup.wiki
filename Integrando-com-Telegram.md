@@ -41,3 +41,6 @@ Se tudo ocorrer bem, você deve obter uma resposta semelhante a essa:
 | Receber o Log do Backup em ".txt" | O Log de Backup em formato .txt será enviado logo após a mensagem de êxito na criação do Arquivo de Backup. | Sim | **O Log de Backup apenas será enviado caso haja êxito na criação do Arquivo de Backup.** | Sim | |
 | Receber Notificações em Casos de Erro ao Gerar o Arquivo de Backup (Log do Erro também) | Caso haja algum erro durante a criação do Arquivo de Backup, o log de erro (em .txt) para este processo será enviado logo após a mensagem de falha na Rotina de Backup. | Sim | |
 
+## Sobre Configurações de Funcionamento Mutáveis 
+**Configurações com "Mutável" igual a "Sim" podem ser sobrescritas para cada Arquivo de Rotina**. 
+Veja mais sobre Como Criar Arquivos de Rotina em ...
