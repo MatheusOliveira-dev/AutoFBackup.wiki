@@ -38,6 +38,6 @@ Se tudo ocorrer bem, você deve obter uma resposta semelhante a essa:
 | Ativar Integração com o Telegram | Para que a Integração esteja disponível para uso e os campos abaixo estejam editáveis, é necessário que essa configuração esteja habilitada. | Sim | |
 | AccessToken Bot | O AccessToken obtido durante a criação do Bot no Telegram. | Não | **Para utilizar o botão de ajuda na obtenção do ChatID Destino, este campo deve estar preenchido.** | |
 | ChatID Destino | O Chat no Telegram para qual o Bot criado enviará mensagens de notificação. | Sim | **Valores negativos geralmente simbolizam grupos, enquanto positivos simbolizam chats privados.** | |
-| Receber o Log do Backup em ".txt" | O Log de Backup em formato .txt será enviado logo após a mensagem de êxito na criação do Arquivo de Backup. | Sim | **O Log de Backup apenas será enviado caso haja êxito na criação do Arquivo de Backup. | Sim | |
+| Receber o Log do Backup em ".txt" | O Log de Backup em formato .txt será enviado logo após a mensagem de êxito na criação do Arquivo de Backup. | Sim | **O Log de Backup apenas será enviado caso haja êxito na criação do Arquivo de Backup.** | Sim | |
 | Receber Notificações em Casos de Erro ao Gerar o Arquivo de Backup (Log do Erro também) | Caso haja algum erro durante a criação do Arquivo de Backup, o log de erro (em .txt) para este processo será enviado logo após a mensagem de falha na Rotina de Backup. | Sim | |
 
