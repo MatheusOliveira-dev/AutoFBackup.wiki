@@ -27,7 +27,7 @@ Se tudo ocorrer bem, você deve obter uma resposta semelhante a essa:
 
 4. Informe no campo "Chat ID Destino" o valor recebido na mensagem acima.
 
-5.Por fim, após preencher os campos necessários, clique no botão de salvar no canto inferior direito.
+5. Por fim, após preencher os campos necessários, clique no botão de salvar no canto inferior direito.
 
 
 
